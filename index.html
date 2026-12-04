@@ -20,6 +20,7 @@
       <ul class="menu">
         <li><a class="active" href="./index.html">首页</a></li>
         <li><a href="./about.html">关于我</a></li>
+        <li><a href="./gallery.html">相册</a></li>
         <li><a href="./contact.html">联系</a></li>
       </ul>
     </nav>
@@ -53,9 +54,9 @@
 
       <div class="stats reveal reveal-5">
         <div class="stat"><b class="grad-text">261</b><span>电子班级</span></div>
-        <div class="stat"><b class="grad-text">585</b><span>高考分</span></div>
         <div class="stat"><b class="grad-text">1:30</b><span>半马成绩</span></div>
         <div class="stat"><b class="grad-text">3</b><span>辩论辩位</span></div>
+        <div class="stat"><b class="grad-text">21</b><span>最长跑过（km）</span></div>
       </div>
     </div>
   </section>
@@ -118,6 +119,35 @@
 
   <div class="divider"></div>
 
+  <!-- ===== 赛道实拍 ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">On The Road</span>
+        <h2>21.0975 公里</h2>
+        <p>跑步是最诚实的运动——你练了多少，脚会替你算清楚。</p>
+      </div>
+
+      <div class="photo-pair uneven">
+        <figure class="frame wide">
+          <img src="./images/marathon-1.jpg" alt="2026 上合昆明马拉松半程马拉松起跑场地背景板" loading="lazy" />
+          <figcaption class="cap">
+            <b>2026 上合昆明马拉松</b>
+            <span>Half Marathon · 12 / 06</span>
+          </figcaption>
+        </figure>
+
+        <figure class="frame contain">
+          <img src="./images/marathon-2.jpg" alt="2025 重庆涪陵白鹤梁半程马拉松成绩证书，净计时 1 小时 33 分 50 秒" loading="lazy" />
+          <figcaption class="cap">
+            <b>白鹤梁半马 · 净计时 1:33:50</b>
+            <span>Pace 4'27" · 2025 / 10 / 26</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== 一句话 ===== -->
   <section class="section">
     <div class="wrap">
@@ -150,10 +180,10 @@
 
         <article class="card">
           <div class="card-icon">🌐</div>
-          <h3>写一个自己的网站</h3>
+          <h3>把学过的东西摆出来</h3>
           <p>
-            就是你现在看到的这个。纯手写 HTML 与 CSS，没有任何框架，
-            目标只有一个：双击文件就能打开，不依赖服务器、不依赖网络。
+            做过的事不该只留在硬盘里。电路、代码、一些还没长成形状的想法，
+            都慢慢往这里搬——公开出来，才有被追问的机会。
           </p>
         </article>
 
@@ -184,13 +214,18 @@
       <div class="section-head center">
         <span class="eyebrow">Navigate</span>
         <h2>继续往下看</h2>
-        <p>这个站点只有三个页面，但它们拼起来是一个完整的人。</p>
+        <p>这个站点只有四个页面，但它们拼起来是一个完整的人。</p>
       </div>
-      <div class="grid grid-2">
+      <div class="grid grid-3">
         <a class="card" href="./about.html" style="display:block">
           <div class="card-icon">👤</div>
           <h3>关于我 · About</h3>
           <p>完整的自我介绍、一路走来的学习经历、技能分布，以及我真正在意的东西。</p>
+        </a>
+        <a class="card" href="./gallery.html" style="display:block">
+          <div class="card-icon">📷</div>
+          <h3>相册 · Gallery</h3>
+          <p>散落在屏幕上的九张风景。滇池的柳、圆通山的秋、还有一张张被我拼成四格的瞬间。</p>
         </a>
         <a class="card" href="./contact.html" style="display:block">
           <div class="card-icon">✉️</div>
@@ -206,10 +241,11 @@
 <!-- ===== 页脚 ===== -->
 <footer class="footer">
   <div class="footer-inner">
-    <p>© 2026 何疆林 · 这是我的第一个网页，手写 HTML + CSS。</p>
+    <p>© 2026 何疆林 · 记录学习、代码与赛道。</p>
     <ul class="footer-links">
       <li><a href="./index.html">首页</a></li>
       <li><a href="./about.html">关于</a></li>
+      <li><a href="./gallery.html">相册</a></li>
       <li><a href="./contact.html">联系</a></li>
     </ul>
   </div>
@@ -222,7 +258,7 @@
       "电子信息工程 · 电子 261 班",
       "在代码与波形之间找秩序",
       "校辩论队三辩 / 半马 1:30 跑者",
-      "这是我的第一个网页"
+      "把学过的东西摆在这里"
     ];
     var el = document.getElementById("typing");
     var li = 0, ci = 0, deleting = false;
