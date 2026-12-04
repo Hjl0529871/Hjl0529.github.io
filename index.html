@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>我的第一个网页 · 何疆林</title>
+<meta name="description" content="何疆林的个人主页：电子信息工程在读，记录学习、思考与成长。" />
+<link rel="stylesheet" href="./asset/style.css" />
+</head>
+<body>
+
+<!-- ===== 导航 ===== -->
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="./index.html">
+      <span class="brand-dot">HJL</span>
+      <span>何疆林 · HE JIANGLIN</span>
+    </a>
+    <nav>
+      <ul class="menu">
+        <li><a class="active" href="./index.html">首页</a></li>
+        <li><a href="./about.html">关于我</a></li>
+        <li><a href="./contact.html">联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-badge reveal">
+        <i></i> CURRENTLY BUILDING · 持续更新中
+      </div>
+
+      <h1 class="reveal reveal-2">我的第一个网页</h1>
+
+      <p class="sub-line reveal reveal-3">
+        <span id="typing"></span><span class="cursor"></span>
+      </p>
+
+      <p class="lead reveal reveal-4">
+        你好，我是<strong>何疆林</strong>。昆明理工大学电子信息工程专业在读，喜欢把复杂的东西拆开、
+        再一点点拼回去。这里是我的第一块自留地——用来存放代码、观点，和一些还没长成形状的想法。
+      </p>
+
+      <div class="hero-actions reveal reveal-5">
+        <a class="btn btn-primary" href="./about.html">认识我一下 →</a>
+        <a class="btn" href="./contact.html">公开联系方式</a>
+      </div>
+
+      <div class="stats reveal reveal-5">
+        <div class="stat"><b class="grad-text">261</b><span>电子班级</span></div>
+        <div class="stat"><b class="grad-text">585</b><span>高考分</span></div>
+        <div class="stat"><b class="grad-text">1:30</b><span>半马成绩</span></div>
+        <div class="stat"><b class="grad-text">3</b><span>辩论辩位</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 简介摘要 ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Introduction</span>
+        <h2>三分钟认识我</h2>
+        <p>如果你只打算在我的主页停留一小会儿，看这三张卡片就够了。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon">⚡</div>
+          <h3>我学的</h3>
+          <p>
+            电子信息工程，电子信息 261 班。从 C 语言、Python 起步，正在向 STM32 嵌入式开发
+            和信号处理的方向走。电路、代码、波形——三条线一起铺开。
+          </p>
+          <div class="tags">
+            <span class="tag">C</span>
+            <span class="tag">Python</span>
+            <span class="tag">STM32</span>
+            <span class="tag">HTML/CSS</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🎙️</div>
+          <h3>我做的</h3>
+          <p>
+            校辩论赛三辩。三辩的任务是把战场上的碎片捡起来，重新摆成一个能赢的阵型。
+            这段经历教我的，比任何一门课都多：结构化表达、临场反应、以及在压力下不慌。
+          </p>
+          <div class="tags">
+            <span class="tag">辩论</span>
+            <span class="tag">结构化表达</span>
+            <span class="tag">临场</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🏃</div>
+          <h3>我跑的</h3>
+          <p>
+            半马 1 小时 30 分，50 米 6.7 秒。跑步对我来说不是锻炼，是一种把脑子清空的方式。
+            长距离的孤独感，和调试跑到凌晨的孤独感，是同一种东西。
+          </p>
+          <div class="tags">
+            <span class="tag">半程马拉松</span>
+            <span class="tag">配速训练</span>
+            <span class="tag">耐力</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===== 一句话 ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="quote">
+        我不太相信“天赋”这个词。我更相信一个人愿意在同一个问题上反复坐多久。
+        <br />
+        <span class="faint">—— 写在第一次把程序跑通的那个晚上</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 正在做 ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Now Doing</span>
+        <h2>最近在忙什么</h2>
+        <p>主页不是为了展示完成品，而是为了记录正在发生的事。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-icon">📘</div>
+          <h3>啃数学，也啃硬件</h3>
+          <p>
+            高等数学里的黎曼和、变上限积分、分部积分，一遍不熟就两遍。
+            同时开始摸 STM32 的寄存器配置——从点灯到串口，一步一步来。
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🌐</div>
+          <h3>写一个自己的网站</h3>
+          <p>
+            就是你现在看到的这个。纯手写 HTML 与 CSS，没有任何框架，
+            目标只有一个：双击文件就能打开，不依赖服务器、不依赖网络。
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">✍️</div>
+          <h3>写点东西</h3>
+          <p>
+            写脚本、写分镜、写一些没人看的段落。写作和编程有点像：
+            都是把模糊的念头逼成精确的结构。
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🧭</div>
+          <h3>想清楚要去哪</h3>
+          <p>
+            电子信息的路很长：考研、就业、嵌入式、通信、芯片……现在还没有答案，
+            但先把每一条路的第一步走出来。
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 站内导览 ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <span class="eyebrow">Navigate</span>
+        <h2>继续往下看</h2>
+        <p>这个站点只有三个页面，但它们拼起来是一个完整的人。</p>
+      </div>
+      <div class="grid grid-2">
+        <a class="card" href="./about.html" style="display:block">
+          <div class="card-icon">👤</div>
+          <h3>关于我 · About</h3>
+          <p>完整的自我介绍、一路走来的学习经历、技能分布，以及我真正在意的东西。</p>
+        </a>
+        <a class="card" href="./contact.html" style="display:block">
+          <div class="card-icon">✉️</div>
+          <h3>联系我 · Contact</h3>
+          <p>公开邮箱与 GitHub 主页。欢迎聊技术、聊项目，也欢迎只是打个招呼。</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== 页脚 ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <p>© 2026 何疆林 · 这是我的第一个网页，手写 HTML + CSS。</p>
+    <ul class="footer-links">
+      <li><a href="./index.html">首页</a></li>
+      <li><a href="./about.html">关于</a></li>
+      <li><a href="./contact.html">联系</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+  // 首屏打字机效果（纯前端，无外部依赖）
+  (function () {
+    var lines = [
+      "电子信息工程 · 电子 261 班",
+      "在代码与波形之间找秩序",
+      "校辩论队三辩 / 半马 1:30 跑者",
+      "这是我的第一个网页"
+    ];
+    var el = document.getElementById("typing");
+    var li = 0, ci = 0, deleting = false;
+
+    function tick() {
+      var text = lines[li];
+      if (!deleting) {
+        ci++;
+        el.textContent = text.slice(0, ci);
+        if (ci === text.length) {
+          deleting = true;
+          return setTimeout(tick, 1600);
+        }
+        return setTimeout(tick, 85);
+      }
+      ci--;
+      el.textContent = text.slice(0, ci);
+      if (ci === 0) {
+        deleting = false;
+        li = (li + 1) % lines.length;
+        return setTimeout(tick, 320);
+      }
+      setTimeout(tick, 35);
+    }
+    tick();
+  })();
+</script>
+
+</body>
+</html>
